@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population per MP: before and after delimitation</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<h1>Population per MP: before and after delimitation</h1>
+<br><br>
+<p class="note">Projected 1 March 2026 population (PopulationIndia, from the July 2020 government projection report) divided by current seats (543) and by proposed seats (816, minister's state-wise list reported by ANI, 28 November 2026). The bill is a proposal.</p>
+<br>
+<div class="bar">
+  <span><span class="sw" style="background:#257de0"></span>Before (543 seats)</span>
+  <span><span class="sw" style="background:#f47230"></span>After (816 proposed seats)</span>
+  <span style="margin-left:auto">
+    <button id="low" class="on">Lowest first</button>
+    <button id="high">Highest first</button>
+  </span>
+</div>
+
+<div id="wrap"><canvas id="chart"></canvas></div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
